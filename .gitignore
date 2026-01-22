@@ -1,0 +1,39 @@
+# Credentials and tokens
+*.keys.json
+credentials.json
+**/credentials/
+**/tokens/
+.env
+.env.*
+!.env.example
+
+# OAuth
+gcp-oauth.keys.json
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# WhatsApp bridge store
+whatsapp-bridge/store/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node
+node_modules/
+npm-debug.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

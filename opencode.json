@@ -1,0 +1,42 @@
+{
+  "$schema": "https://opencode.ai/opencode.json",
+  "mcpServers": {
+    "gmail": {
+      "command": "npx",
+      "args": ["@gongrzhe/server-gmail-autoauth-mcp"],
+      "env": {
+        "GOOGLE_OAUTH_CREDENTIALS": "~/.gmail-mcp/gcp-oauth.keys.json"
+      }
+    },
+    "google-calendar": {
+      "command": "npx",
+      "args": ["@cocal/google-calendar-mcp"],
+      "env": {
+        "GOOGLE_OAUTH_CREDENTIALS": "~/.google-calendar-mcp/gcp-oauth.keys.json"
+      }
+    },
+    "google-drive": {
+      "command": "npx",
+      "args": ["@anthropic/mcp-server-gdrive"],
+      "env": {
+        "GDRIVE_CREDENTIALS_PATH": "~/.gdrive-mcp/credentials.json"
+      }
+    },
+    "whatsapp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "~/.whatsapp-mcp/whatsapp-mcp-server",
+        "run",
+        "main.py"
+      ]
+    },
+    "things3": {
+      "command": "npx",
+      "args": ["@urbanogardun/things3-mcp"],
+      "env": {
+        "THINGS3_AUTH_TOKEN": ""
+      }
+    }
+  }
+}
